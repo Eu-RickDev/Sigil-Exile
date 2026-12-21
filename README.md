@@ -30,8 +30,6 @@ O app confere ao abrir se há uma versão nova nesta página. Se houver, ele mos
 
 ## Licença e créditos
 
-O código-fonte será aberto em breve, sob a licença MIT.
-
 O app usa:
 - o [Path of Building 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT);
 - o filtro do [NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2);
