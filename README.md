@@ -4,6 +4,8 @@ App para Windows que ajuda a montar e evoluir builds no **Path of Exile 2**.
 
 **[⬇ Baixar a última versão](https://github.com/Eu-RickDev/Sigil-Exile/releases/latest)**: na página da release, baixe o `SigilExile-Setup-<versão>.exe` e rode.
 
+![Tela de equipamento e status, com o item aberto como no jogo](imagens/equipamento.webp)
+
 ## O que ele faz
 
 - **Importa o personagem** pelo poe.ninja, pelo código do Path of Building 2 ou por um arquivo `.xml`.
@@ -13,6 +15,30 @@ App para Windows que ajuda a montar e evoluir builds no **Path of Exile 2**.
 - **Busca no trade** e mostra onde gastar o seu dinheiro.
 - **Gera o filtro de loot**.
 - **Assistente de IA** que entende a sua build, com conversa por voz opcional.
+
+## Telas
+
+As imagens usam o personagem e o guia de exemplo que vêm no app. Para abrir os mesmos dados, clique em **Abrir exemplo** na tela inicial.
+
+### Guia
+
+Mostra quanto falta para o seu personagem chegar ao guia e o que fazer primeiro.
+
+![Comparação do personagem com o guia de exemplo](imagens/guia.webp)
+
+### Árvore de passivas
+
+![Árvore de passivas com os nós alocados](imagens/arvore.webp)
+
+### Simulador de craft
+
+Use as currencies num item de teste e veja a chance de cada mod.
+
+![Simulador de craft com um anel raro e as currencies](imagens/craft.webp)
+
+### Filtro de loot
+
+![Prévia de como os itens aparecem no chão com o filtro](imagens/filtro.webp)
 
 ## Requisitos
 
