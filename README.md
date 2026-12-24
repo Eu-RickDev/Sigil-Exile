@@ -30,11 +30,21 @@ Mostra quanto falta para o seu personagem chegar ao guia e o que fazer primeiro.
 
 ![Árvore de passivas com os nós alocados](imagens/arvore.webp)
 
+### Onde gastar
+
+Diga quanto você tem, o que quer melhorar e em quais peças. O app procura no trade e mostra o que compensa comprar.
+
+![Onde gastar, com o orçamento, o que melhorar e as peças do inventário](imagens/onde-gastar.webp)
+
 ### Simulador de craft
 
 Use as currencies num item de teste e veja a chance de cada mod.
 
 ![Simulador de craft com um anel raro e as currencies](imagens/craft.webp)
+
+Ou escolha os mods que você quer: o app monta o passo a passo, com quantas currencies você deve gastar em média e o custo.
+
+![Passo a passo para fazer um anel com vida e resistência a fogo](imagens/craft-passo-a-passo.webp)
 
 ### Filtro de loot
 
